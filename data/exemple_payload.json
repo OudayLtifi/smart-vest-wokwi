@@ -1,0 +1,9 @@
+{
+  "device": "sv-ABC123",
+  "heart_rate_bpm": 122,
+  "temperature_c": 37.0,
+  "humidity_pct": 55.0,
+  "alarm": false,
+  "reason": "OK",
+  "uptime_s": 8
+}
