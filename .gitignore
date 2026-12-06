@@ -1,0 +1,9 @@
+.vscode/
+.pio/
+build/
+*.elf
+*.bin
+*.hex
+*.uf2
+.DS_Store
+Thumbs.db
